@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\window App\\Demo_Web\\TicketContt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7710B0-CCED-4CB8-964B-C1321ACA74A9}|TicketContt\\TicketContt.csproj|D:\\window App\\Demo_Web\\TicketContt\\ticketcontt\\controllers\\admincontrollercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7710B0-CCED-4CB8-964B-C1321ACA74A9}|TicketContt\\TicketContt.csproj|solutionrelative:ticketcontt\\controllers\\admincontrollercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7710B0-CCED-4CB8-964B-C1321ACA74A9}|TicketContt\\TicketContt.csproj|d:\\window app\\demo_web\\ticketcontt\\ticketcontt\\controllers\\ticketcontrollercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7710B0-CCED-4CB8-964B-C1321ACA74A9}|TicketContt\\TicketContt.csproj|solutionrelative:ticketcontt\\controllers\\ticketcontrollercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7710B0-CCED-4CB8-964B-C1321ACA74A9}|TicketContt\\TicketContt.csproj|D:\\window App\\Demo_Web\\TicketContt\\ticketcontt\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7710B0-CCED-4CB8-964B-C1321ACA74A9}|TicketContt\\TicketContt.csproj|solutionrelative:ticketcontt\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B7710B0-CCED-4CB8-964B-C1321ACA74A9}|TicketContt\\TicketContt.csproj|D:\\window App\\Demo_Web\\TicketContt\\ticketcontt\\controllers\\tcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B7710B0-CCED-4CB8-964B-C1321ACA74A9}|TicketContt\\TicketContt.csproj|solutionrelative:ticketcontt\\controllers\\tcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminControllerController.cs",
+              "DocumentMoniker": "D:\\window App\\Demo_Web\\TicketContt\\TicketContt\\Controllers\\AdminControllerController.cs",
+              "RelativeDocumentMoniker": "TicketContt\\Controllers\\AdminControllerController.cs",
+              "ToolTip": "D:\\window App\\Demo_Web\\TicketContt\\TicketContt\\Controllers\\AdminControllerController.cs",
+              "RelativeToolTip": "TicketContt\\Controllers\\AdminControllerController.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAAAAAHUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:05:58.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TicketControllerController.cs",
+              "DocumentMoniker": "D:\\window App\\Demo_Web\\TicketContt\\TicketContt\\Controllers\\TicketControllerController.cs",
+              "RelativeDocumentMoniker": "TicketContt\\Controllers\\TicketControllerController.cs",
+              "ToolTip": "D:\\window App\\Demo_Web\\TicketContt\\TicketContt\\Controllers\\TicketControllerController.cs",
+              "RelativeToolTip": "TicketContt\\Controllers\\TicketControllerController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAQwJQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:04:27.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\window App\\Demo_Web\\TicketContt\\TicketContt\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "TicketContt\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\window App\\Demo_Web\\TicketContt\\TicketContt\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "TicketContt\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAAEkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T17:42:35.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TController.cs",
+              "DocumentMoniker": "D:\\window App\\Demo_Web\\TicketContt\\TicketContt\\Controllers\\TController.cs",
+              "RelativeDocumentMoniker": "TicketContt\\Controllers\\TController.cs",
+              "ToolTip": "D:\\window App\\Demo_Web\\TicketContt\\TicketContt\\Controllers\\TController.cs",
+              "RelativeToolTip": "TicketContt\\Controllers\\TController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:49:11.043Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
